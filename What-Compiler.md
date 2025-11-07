@@ -1,4 +1,8 @@
 # What Programming language
+### Disclaimer
+---
+The project is still on planning phase as it requires the file system and the executable architecture to be executed
+---
 This page is going to be dedicated to documenting thoughts and insights for the planning of the What programming language, that is planned to be the backbone of the VanadiumOS.
 ## Structure and Characters
 | Character          | Meaning                                                                                                                                                                                                        |
